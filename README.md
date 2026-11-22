@@ -1,3 +1,5 @@
+<img width="400" height="250" alt="image_3" src="https://github.com/user-attachments/assets/6f6c0609-2ca2-4787-b274-024d63c5b4dc" />
+
 # Purchase (30 DAY MONEY BACK GUARANTEE)
 - Spartan AntiCheat [on BuiltByBit](https://www.builtbybit.com/resources/11196) ``Many Payment Methods!``
 - Spartan AntiCheat [on Stripe](https://buy.stripe.com/14AaEW7bJ55u0Vj2fbgfu03) ``Many Payment Methods!``
